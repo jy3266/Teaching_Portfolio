@@ -28,6 +28,11 @@
 남아 있고 현재 링크가 있는 사람은 누구나 볼 수 있는 상태이므로, 원하지 않는 학생은 해당 파일의
 공유를 제한하거나 삭제를 요청할 수 있습니다.
 
+**2026년 2학기 자료에 관하여** — 성균관대 · 청주대 · 동양대 · 한양대의 2026년 2학기 수업 기록은
+학생들이 수업 공유 폴더(Google Drive)에 직접 올린 발표 자료 · 시연 영상과, 학생들이 올린 유튜브 영상으로
+구성했습니다. 사이트 화면에는 이름만 싣고 학번은 싣지 않았으며, 썸네일은 얼굴이나 학번이 보이지 않는
+페이지 · 프레임을 골랐습니다. 다만 링크로 연결된 원본 파일 중 일부는 파일명이나 표지에 학번이 남아 있습니다.
+
 삭제 요청: 본인의 작품·사진·이름을 내리고 싶은 경우 담당 교수에게 연락하면
 확인 후 즉시 삭제합니다.
 
@@ -60,6 +65,12 @@ the instructor's YouTube channel. The eighteen per-presenter clips are too large
 instead; each card links straight to the clip for that student. Those clips still contain ID numbers,
 chat, the presenters' voices and, in places, a desktop, and are currently viewable by anyone with the
 link — any student who would rather not be there can have their file restricted or removed.
+
+**On the fall-2026 entries** — the fall-2026 records for Sungkyunkwan, Cheongju, Dongyang and Hanyang
+are built from the decks and demo videos the students uploaded to the shared course folders on Google Drive,
+and from the YouTube videos they posted. The pages show names only, never student numbers, and the thumbnails
+were chosen from pages and frames without faces or student numbers; some of the linked source files, however,
+still carry a student number in the file name or on the cover.
 
 Takedown: anyone who wants their work, photograph or name removed may contact the instructor;
 it will be taken down promptly.
