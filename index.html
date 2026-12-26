@@ -661,6 +661,10 @@
   .piece h4 { font-family: var(--display); font-weight: 700; letter-spacing: -.015em; font-size: clamp(1.25rem,2.4vw,1.55rem); margin: 0; }
   .piece-shots { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; }
   .piece-shots .shot:first-child { grid-column: 1 / -1; }
+  .note-in a, .uni-head p a, .lede p a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+  .facts .wide { grid-column: 1 / -1; }
+  .booklet { display: grid; grid-template-columns: 1fr; gap: .8rem; }
+  .booklet .shot img { aspect-ratio: auto; }
   .piece-shots .shot:first-child img { aspect-ratio: 21/9; max-height: 68vh; }
 
   /* ── notes ──────────────────────────────── */
@@ -780,6 +784,7 @@
         <a class="tab" id="tab-nima" href="#nima"><span class="ko">1st N.I.M.A 전시</span><span class="en">1st N.I.M.A</span> <i>13</i></a>
         <a class="tab" id="tab-workshop" href="#workshop"><span class="ko">언리얼 기반 실감 콘텐츠 제작 워크숍</span><span class="en">Unreal Immersive Content Workshop</span> <i>8</i></a>
         <a class="tab" id="tab-aivideo" href="#aivideo"><span class="ko">AI 기반 영상 제작 워크숍</span><span class="en">AI Video Production Workshop</span> <i>11</i></a>
+        <a class="tab" id="tab-cbf" href="#cbf"><span class="ko">제7회 크리에이티브 브릿지 페스티벌</span><span class="en">7th Creative Bridge Festival</span> <i>13</i></a>
       </div>
       <div class="tablist" data-uni="u-cju" hidden>
         <a class="tab" id="tab-cju-q1" href="#cju-q1"><span class="ko">인터랙션 디자인 — 1분기</span><span class="en">Interaction Design — Q1</span> <i>9</i></a>
@@ -873,6 +878,15 @@
               <span class="go"><span class="en">Open the exhibition →</span><span class="ko">전시 보기 →</span></span>
             </span>
           </a>
+          <a class="fslide t-skku" href="#cbf">
+            <img src="assets/img/cbf-08-1.jpg" alt="Tuning — installation view at the 7th Creative Bridge Festival" loading="lazy">
+            <span class="fcap">
+              <small><span class="dot"></span><span class="ko">성균관대 · 제7회 크리에이티브 브릿지 페스티벌</span><span class="en">Sungkyunkwan · 7th Creative Bridge Festival</span></small>
+              <b>Tuning</b>
+              <em><span class="ko">김가영 · 김정민 · 에제키엘</span><span class="en">Kim Gayoung, Kim Jungmin, Ezekiel</span></em>
+              <span class="go"><span class="ko">전시 보기 →</span><span class="en">Open the exhibition →</span></span>
+            </span>
+          </a>
           <a class="fslide t-hyu" href="#hyu-im">
             <img src="assets/img/hyu-im-fin-02-1.jpg" alt="A Campealing Project — the campfire burning green" loading="lazy">
             <span class="fcap">
@@ -889,6 +903,7 @@
           <button type="button" class="t-skku" aria-current="false" aria-label="Inflection Point of Seasons"><img src="assets/img/087-inflection-point-installation-view.jpg" alt=""></button>
           <button type="button" class="t-dyu" aria-current="false" aria-label="HalfSpan"><img src="assets/img/dyu-ld26-07-1.jpg" alt=""></button>
           <button type="button" class="t-skku" aria-current="false" aria-label="Will you walk with ____?"><img src="assets/img/108-will-you-walk-with-installation-view.jpg" alt=""></button>
+          <button type="button" class="t-skku" aria-current="false" aria-label="Tuning"><img src="assets/img/cbf-08-1.jpg" alt=""></button>
           <button type="button" class="t-hyu" aria-current="false" aria-label="A Campealing Project"><img src="assets/img/hyu-im-fin-02-1.jpg" alt=""></button>
         </div>
       </div>
@@ -899,7 +914,7 @@
       <div class="stat"><b data-count="11">11</b><span><span class="en">Courses</span><span class="ko">과목</span></span><i><span class="en">All completed · 2025 – 2026</span><span class="ko">모두 완료 · 2025 – 2026</span></i></div>
       <div class="stat"><b data-count="91">91</b><span><span class="en">Team &amp; final works</span><span class="ko">팀 · 기말 작품</span></span><i><span class="en"><span class="nw">SKKU 40</span> · <span class="nw">CJU 34</span> · <span class="nw">DYU 15</span> · <span class="nw">HYU 2</span></span><span class="ko"><span class="nw">성균관대 40</span> · <span class="nw">청주대 34</span> · <span class="nw">동양대 15</span> · <span class="nw">한양대 2</span></span></i></div>
       <div class="stat"><b data-count="26">26</b><span><span class="en">Individual reviews</span><span class="ko">개인 발표</span></span><i><span class="en">Recorded critiques · DYU 2025</span><span class="ko">크리틱 녹화 · 동양대 2025</span></i></div>
-      <div class="stat"><b data-count="2">2</b><span><span class="en">Exhibitions</span><span class="ko">전시</span></span><i><span class="en">N.I.M.A 2026 · CJU Graduation Show</span><span class="ko">N.I.M.A 2026 · 청주대 졸업전시</span></i></div>
+      <div class="stat"><b data-count="3">3</b><span><span class="en">Exhibitions</span><span class="ko">전시</span></span><i><span class="en">N.I.M.A 2026 · Creative Bridge · CJU Graduation Show</span><span class="ko">N.I.M.A 2026 · 크리에이티브 브릿지 · 청주대 졸업전시</span></i></div>
     </div>
   </section>
 
@@ -945,7 +960,7 @@
           <li>2026</li>
           <li><span class="en">5 courses</span><span class="ko">5과목</span></li>
           <li><span class="en">40 teams &amp; works</span><span class="ko">팀 · 작품 40</span></li>
-          <li><span class="en">1 exhibition</span><span class="ko">전시 1회</span></li>
+          <li><span class="en">2 exhibitions</span><span class="ko">전시 2회</span></li>
         </ul>
         <a class="ub-more" href="#skku"><span class="en">Program overview</span><span class="ko">학과 · 수업 개요</span> <span class="arr" aria-hidden="true">→</span></a>
       </header>
@@ -1007,6 +1022,16 @@
             <b class="ctitle"><span class="en">AI Video Production Workshop</span><span class="ko">AI 기반 영상 제작 워크숍</span></b>
             <span class="cdesc"><span class="en">Generative AI as a pipeline that accumulates daily — a 30 Days Project at the midterm, then AI × Unreal games, installations and web pieces at the final.</span><span class="ko">생성형 AI를 매일 쌓이는 제작 파이프라인으로 — 중간은 30 Days Project, 기말은 AI × Unreal 결합 게임 · 설치 · 웹 작품.</span></span>
             <span class="cmeta"><span class="en">11 final works · 10 midterm teams</span><span class="ko">기말 11점 · 중간발표 10팀</span></span>
+          </span>
+          <span class="cgo" aria-hidden="true">→</span>
+        </a>
+        <a class="ccard" href="#cbf" data-status="done" data-kind="show">
+          <span class="cthumb"><img src="assets/img/cbf-poster.jpg" style="object-position:50% 4%" alt="" loading="lazy"><span class="cbadge show"><span class="ko">전시</span><span class="en">Exhibition</span></span></span>
+          <span class="cbody">
+            <span class="cterm"><span class="ko">2026.12.21 – 12.23 · 성균갤러리</span><span class="en">21 – 23 December 2026 · Sungkyun Gallery</span></span>
+            <b class="ctitle"><span class="ko">제7회 크리에이티브 브릿지 페스티벌</span><span class="en">7th Creative Bridge Festival</span></b>
+            <span class="cdesc"><span class="ko">전국 대학생 · 대학원생 인터랙티브 아트 공모전의 선정작 전시. 13점 가운데 9점이 수업에서 이어진 작업입니다. 팽지현과 공동 큐레이팅.</span><span class="en">Works selected from a nationwide student open call for interactive art — nine of the thirteen grew out of these courses. Co-curated with Paeng Jihyun.</span></span>
+            <span class="cmeta"><span class="ko">13점 · 24명</span><span class="en">13 works · 24 artists</span></span>
           </span>
           <span class="cgo" aria-hidden="true">→</span>
         </a>
@@ -1273,10 +1298,10 @@
     <p class="en">All three are built as project-based teaching that fuses <b>virtual environments, AI, physical computing and projection mapping</b> into audience-centred immersive experience. Students construct space and narrative around Unreal Engine, then wire in Arduino sensors and real-time media to extend a digital environment out into an actual exhibition space.</p>
     <p class="ko">수업은 특정 소프트웨어의 기능을 익히는 데 머무르지 않고, <b>개념 설정 → 사용자 경험 설계 → 기술적 문제 해결 → 관객 앞에서의 안정적 운영</b>까지 전 과정을 직접 통과하도록 설계했습니다. 예술적 의도와 기술적 구현, 공간 연출과 관객 상호작용을 분리된 항목이 아니라 하나의 통합된 창작 과정으로 이해하게 하는 데 중점을 두었습니다.</p>
     <p class="en">The courses do not stop at learning what a piece of software can do. Each student passes through the whole arc — <b>setting a concept, designing the audience experience, solving the technical problems, and running the work reliably in front of a live audience</b> — so that artistic intent, technical implementation, spatial staging and interaction are understood as one continuous act of making rather than four separate subjects.</p>
-    <p class="ko">2026년 2학기에는 <b>언리얼 기반 실감 콘텐츠 제작 워크숍</b>과 <b>AI 기반 영상 제작 워크숍</b>이 이어졌습니다. 두 워크숍은 4주차 미니 프로젝트에서 중간발표 · 11월 기말 사전 발표를 거쳐 12월 7일 · 14일 기말발표까지 기록했고, 기말 작품은 각각 8건과 11건입니다. 많은 팀이 11월 <b>크리에이티브 브릿지 페스티벌</b> 공모에도 지원서를 냈습니다.</p>
-    <p class="en">In fall 2026 two workshops followed: the <b>Unreal Immersive Content Workshop</b> and the <b>AI Video Production Workshop</b>. Both are recorded from the week-4 mini projects through the midterm and the November pre-final review to the final reviews on 7 and 14 December — eight final works in one, eleven in the other. Many teams also applied to the <b>Creative Bridge Festival</b> open call in November.</p>
+    <p class="ko">2026년 2학기에는 <b>언리얼 기반 실감 콘텐츠 제작 워크숍</b>과 <b>AI 기반 영상 제작 워크숍</b>이 이어졌습니다. 두 워크숍은 4주차 미니 프로젝트에서 중간발표 · 11월 기말 사전 발표를 거쳐 12월 7일 · 14일 기말발표까지 기록했고, 기말 작품은 각각 8건과 11건입니다. 많은 팀이 11월 <b>크리에이티브 브릿지 페스티벌</b> 공모에 지원했고, 선정작은 12월 21–23일 성균갤러리의 <a href="#cbf">제7회 크리에이티브 브릿지 페스티벌</a>에서 전시되었습니다.</p>
+    <p class="en">In fall 2026 two workshops followed: the <b>Unreal Immersive Content Workshop</b> and the <b>AI Video Production Workshop</b>. Both are recorded from the week-4 mini projects through the midterm and the November pre-final review to the final reviews on 7 and 14 December — eight final works in one, eleven in the other. Many teams applied to the <b>Creative Bridge Festival</b> open call in November, and the selected works were shown at Sungkyun Gallery on 21–23 December in the <a href="#cbf">7th Creative Bridge Festival</a>.</p>
     <p class="byline">
-      <i>2026.03 – 12 · 5 COURSES · 1 EXHIBITION · SPRING 21 TEAMS · FALL 19 FINAL WORKS</i>
+      <i>2026.03 – 12 · 5 COURSES · 2 EXHIBITIONS · SPRING 21 TEAMS · FALL 19 FINAL WORKS</i>
     </p>
   </header>
 
@@ -1498,6 +1523,7 @@
         <div class="files">
           <a class="chip doc" href="https://docs.google.com/document/d/163gxzgz_2Yf6E6xyZAAg3unGoj_ALw2aciFZAih40W0/edit" target="_blank" rel="noopener"><span class="ko">작품 설명</span><span class="en">Statement</span></a>
         </div>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a></span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a></span></p>
       </article>
 
     </div>
@@ -2295,6 +2321,7 @@
           <a class="chip dir" href="https://drive.google.com/drive/folders/10190I8nC2NNfuochGoMb7zbS7hwhBxuS" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation</span></a>
           <a class="chip img" href="https://drive.google.com/file/d/1GQ9hrBfWSgQDcnSjgZUU53P-lD-FlEAN/view" target="_blank" rel="noopener"><span class="ko">작품 영상</span><span class="en">Work video</span></a>
         </div>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a> (「Pond; 고해소」)</span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a> as “Pond; The Confessional”</span></p>
       </article>
 
     </div>
@@ -2345,8 +2372,8 @@
     <p class="en">The midterm, <b>Time Machine</b>, is a physical mechanism built with Arduino, Fusion 360, TouchDesigner and MadMapper. The final, <b>Immersive Time</b>, is an installation in Unreal Engine that the audience's hands and body enter. While the AI generates, builds and renders, waiting is unavoidable — the studio uses that waiting as critique time.</p>
     <p class="ko"><b>2026년 12월 7일과 14일, 두 차례의 기말발표로 마친 수업입니다.</b> 기말 과제 Immersive Time에서는 팀 5건 · 개인 3건, 모두 8건이 발표되었습니다. 네 팀은 중간의 Time Machine을 이어 센서 입력이 언리얼 엔진이나 웹 화면을 바꾸는 설치로 키웠고, 「Your Type」의 2인 팀은 두 개의 개인 작업으로, 「서행」 팀은 언리얼 레이싱 게임이라는 새 주제로 옮겨 갔습니다. 4주차 미니 프로젝트는 각자의 시간 개념을 채팅창만으로(Ver.1), 그리고 API · 서브에이전트 · MCP · 스킬을 서로 연결해(Ver.2) 두 번 구현하는 개인 습작이고, 중간 과제 Time Machine은 팀이 그중 하나의 개념을 관객 입력에 반응하는 물리 장치로 옮긴 결과입니다. 16주 일정 · 과제 · 레퍼런스는 아래 수업 사이트에서 볼 수 있습니다.</p>
     <p class="en"><b>The course closed with two rounds of final reviews, on 7 and 14 December 2026.</b> Eight works were presented for the final, Immersive Time — five by teams, three by individuals. Four teams carried their midterm Time Machine forward into installations where sensor input changes an Unreal Engine or web scene; the “Your Type” pair split into two solo pieces, and the “Seohaeng” team moved to a new subject, an Unreal racing game. The week-4 mini project is an individual study that builds one’s own idea of time twice — once from a chat window alone (Ver.1), once with the API, subagents, MCP and skills wired together (Ver.2) — and the midterm, Time Machine, is what each team made when it carried one of those ideas into a physical device that answers the audience. The schedule, briefs and references are on the course site below.</p>
-    <p class="ko">기말 작업 중 다섯 건(The Time We Hold · 자아의 정원 · Living Leaving Things · type: rain_forest · CITYSCAPE)은 선정작에 3 × 3 m 전시 공간과 전시지원금을 주는 <b>Creative Bridge Festival</b>(크리에이티브 브릿지 페스티벌) 공모(2026.11.23 마감)에도 지원서를 냈습니다.</p>
-    <p class="en">Five of the final works (The Time We Hold, The Garden of Selves, Living Leaving Things, type: rain_forest, CITYSCAPE) were also entered in the open call of the <b>Creative Bridge Festival</b>, which gives selected works a 3 × 3 m exhibition space and exhibition funding (applications closed 23 Nov 2026).</p>
+    <p class="ko">기말 작업 중 다섯 건(The Time We Hold · 자아의 정원 · Living Leaving Things · type: rain_forest · CITYSCAPE)은 선정작에 3 × 3 m 전시 공간과 전시지원금을 주는 <b>Creative Bridge Festival</b>(크리에이티브 브릿지 페스티벌) 공모(2026.11.23 마감)에도 지원서를 냈습니다. 이 가운데 <b>The Time We Hold</b>와 <b>type: rain_forest</b>가 선정되어 <a href="#cbf">12월 전시</a>에 출품되었고, 김동희는 별도 작품 「⇄」로 참여했습니다.</p>
+    <p class="en">Five of the final works (The Time We Hold, The Garden of Selves, Living Leaving Things, type: rain_forest, CITYSCAPE) were also entered in the open call of the <b>Creative Bridge Festival</b>, which gives selected works a 3 × 3 m exhibition space and exhibition funding (applications closed 23 Nov 2026). <b>The Time We Hold</b> and <b>type: rain_forest</b> were selected and <a href="#cbf">shown in December</a>; Kim Donghee took part with a separate work, “⇄”.</p>
     <dl class="facts">
       <div><dt><span class="ko">학기</span><span class="en">Term</span></dt><dd><span class="ko">2026학년도 2학기 · 16주</span><span class="en">Fall 2026 · 16 weeks</span></dd></div>
       <div><dt><span class="ko">수업 사이트</span><span class="en">Course site</span></dt><dd><a href="https://jy3266.github.io/Junoh_Yu_Time_Class/workshop.html" target="_blank" rel="noopener"><span class="ko">워크숍 웹사이트</span><span class="en">Workshop website</span></a></dd></div>
@@ -2436,6 +2463,7 @@
           <a class="chip pdf" href="https://drive.google.com/file/d/1TLbGAXep94SEhNRXHYnOBCkIMTsmjWQp/view" target="_blank" rel="noopener"><span class="ko">크리에이티브 브릿지 페스티벌 지원서</span><span class="en">Creative Bridge Festival application</span></a>
         </div>
         <p class="note-in"><span class="ko">← 중간발표 「The Time We Hold」의 원판 장치를 언리얼 엔진 속 촛불과 연결해 발전</span><span class="en">← developed from the midterm “The Time We Hold”, its discs now driving candles rendered in Unreal Engine</span></p>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a></span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a></span></p>
       </article>
 
       <article class="work">
@@ -2516,6 +2544,7 @@
           <a class="chip pdf" href="https://drive.google.com/file/d/1QPj7WCdlkHinm_bzA4-ZY1NAJBSNOcuS/view" target="_blank" rel="noopener"><span class="ko">크리에이티브 브릿지 페스티벌 지원서 (초안)</span><span class="en">Creative Bridge Festival application (draft)</span></a>
         </div>
         <p class="note-in"><span class="ko">← 중간발표 「Your Type」(한민택 · 홍준서)에서 발전한 개인 작업 · 홍준서는 초기 웹 프로토타입 공동 기획으로 크레딧</span><span class="en">← a solo piece grown from the midterm “Your Type” (Han Mintaek, Hong Junseo); Hong Junseo is credited for co-planning the early web prototype</span></p>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a></span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a></span></p>
       </article>
 
       <article class="work">
@@ -2921,6 +2950,7 @@
           <a class="chip pdf" href="https://drive.google.com/file/d/1nSWyp0Y6zEbQuIzfvrv8eB7-xbmh5iZO/view" target="_blank" rel="noopener"><span class="ko">크리에이티브 브릿지 페스티벌 지원서</span><span class="en">Creative Bridge Festival application</span></a>
         </div>
         <p class="note-in"><span class="ko">← 중간발표 「Generated World」 팀 · 기말 사전 발표에서는 실제 인터뷰와 AI로 얼굴 · 목소리를 바꾼 인터뷰를 교차시키는 설치 「Human Interview」였다</span><span class="en">← the midterm “Generated World” team; at the pre-final it was “Human Interview”, an installation cutting between real interviews and versions with AI-swapped faces and voices</span></p>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a> (「인간 인증」)</span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a> as “Human Verification”</span></p>
       </article>
 
       <article class="work">
@@ -3115,12 +3145,17 @@
           <p class="en sub">A translucent giant — the generative model — mimics whoever stands before the camera, wipes their face away and drops figures wearing their clothes into the crowd circling its feet; the more people take part, the more its face becomes everyone’s average.</p>
         </div>
         <div class="media">
+          <a class="mcard" href="https://youtu.be/EU5InTNiOc4" target="_blank" rel="noopener">
+            <span class="mthumb"><img src="assets/img/skku-av-fin-10-2.jpg" alt="Demo video — the point-cloud giant above the crowd" loading="lazy"><span class="play"><span></span></span></span>
+            <span class="mmeta"><b><span class="ko">시연 영상</span><span class="en">Demo video</span></b><em>YouTube</em></span>
+          </a>
           <a class="mcard" href="https://drive.google.com/file/d/1oZT5IRXh_bX31bEt2n1wxZdU_IAPRt-3/view" target="_blank" rel="noopener">
             <span class="mthumb pdf"><img src="assets/img/skku-av-fin-10-1.jpg" alt="Final deck" loading="lazy"></span>
             <span class="mmeta"><b><span class="ko">기말발표 자료</span><span class="en">Final deck</span></b><em>PDF</em></span>
           </a>
         </div>
         <div class="files">
+          <a class="chip yt" href="https://youtu.be/gKsAd0ELSig" target="_blank" rel="noopener"><span class="ko">발표 영상</span><span class="en">Presentation video</span></a>
           <a class="chip file" href="https://drive.google.com/file/d/1_oVu_WhVp46d_KiHbfpuCg-rV8O_lhjL/view" target="_blank" rel="noopener"><span class="ko">작품 웹 파일 「BIG BROTHER IS LEARNING YOU」 (HTML)</span><span class="en">Web piece “BIG BROTHER IS LEARNING YOU” (HTML)</span></a>
           <a class="chip pdf" href="https://drive.google.com/file/d/1Bw16ck0riRzbiNQqHcwzuXQ4kN8ja3Ln/view" target="_blank" rel="noopener"><span class="ko">기말 사전 발표 — 우리를 입은 사람들</span><span class="en">Pre-final deck — People Wearing Us</span></a>
         </div>
@@ -3572,6 +3607,275 @@
     </div>
   </div>
 
+</section>
+
+<!-- ══════════ 제7회 크리에이티브 브릿지 페스티벌 ══════════ -->
+<section class="panel" id="p-cbf" tabindex="-1" hidden>
+
+  <div class="exhibit-top">
+    <button class="poster" type="button" aria-label="Enlarge exhibition poster">
+      <img src="assets/img/cbf-poster.jpg" alt="7th Creative Bridge Festival poster">
+    </button>
+    <div class="lede">
+      <h2><span class="ko">제7회 크리에이티브 브릿지 페스티벌</span><span class="en">7th Creative Bridge Festival</span></h2>
+      <p class="ko"><b>기술과 예술을 잇고, 감각과 경험을 연결하다.</b></p>
+      <p class="en"><b>Bridging technology and art, connecting sense and experience.</b></p>
+      <p class="ko">2026년 제7회 크리에이티브 브릿지 페스티벌(Creative Bridge Festival)은 전국 대학의 대학생과 대학원생을 대상으로 진행된 인터랙티브 아트 공모전의 선정작 전시로, 예술적 상상력과 기술적 실험을 바탕으로 새로운 창작과 소통의 가능성을 탐색한다.</p>
+      <p class="en">The 7th Creative Bridge Festival (2026) presents the works selected from an interactive art open call for undergraduate and graduate students at universities across Korea. Drawing on artistic imagination and technical experiment, it explores new possibilities for making and communicating.</p>
+      <p class="ko">이번 전시에서는 다양한 학과와 전공의 학생들이 각자의 전문성과 창의적 시각을 바탕으로 제작한 <b>13개의 선정작</b>을 선보인다. 인터랙티브 미디어, 사운드, 프로젝션 맵핑, 키네틱 아트, 퍼포먼스 등 다양한 매체를 활용한 작품들은 시간과 기억, 공간과 관계, 인간과 기술, 그리고 일상 속에서 마주하는 사회적 질문을 저마다의 방식으로 풀어낸다.</p>
+      <p class="en">The exhibition shows <b>thirteen selected works</b> by students from different departments and majors, each made from their own expertise and creative viewpoint. Across interactive media, sound, projection mapping, kinetic art and performance, they take up time and memory, space and relationships, humans and technology, and the social questions met in daily life.</p>
+      <p class="ko">관객의 움직임과 목소리, 선택과 신체적 감각은 작품을 변화시키는 요소가 된다. 관객은 작품을 바라보는 감상자를 넘어 창작 과정에 참여하는 주체가 되며, 자신의 경험과 해석을 통해 작품에 새로운 의미를 더한다.</p>
+      <p class="en">The audience’s movement, voice, choices and bodily senses change the works. Visitors are more than viewers: they take part in the making, and add new meaning through their own experience and interpretation.</p>
+      <p class="ko">본 전시에서 서로 다른 학문적 배경과 창의적 시각을 지닌 학생들이 예술과 기술의 경계를 넘어 교류하고, 새로운 창작 가능성을 모색하는 융합의 장을 마련하고자 한다. 미래 창작자들의 실험적 시도와 도전이 관객의 경험으로 확장되며, 예술과 기술을 통해 우리가 살아가는 세계를 새로운 시각으로 바라보는 계기가 되기를 기대한다.</p>
+      <p class="en">The exhibition aims to be a meeting ground where students of different academic backgrounds cross the boundary between art and technology and look for new ways to create. We hope the experiments of these future makers extend into the audience’s experience, and offer a fresh way of seeing the world we live in.</p>
+      <p class="note-in"><span class="ko">선정작 13점 가운데 9점은 이 아카이브에 실린 수업 작품이거나 거기서 이어진 작업입니다. 각 작품의 ← 표시를 누르면 해당 수업으로 이동합니다.</span><span class="en">Nine of the thirteen works were made in, or continue from, courses in this archive. The ← line on a work leads to its course.</span></p>
+      <dl class="facts">
+        <div><dt><span class="ko">오프닝</span><span class="en">Opening</span></dt><dd><span class="ko">2026.12.21 (월) 17:00<br>퍼포먼스 — 배윤재 (인터랙티브 사운드 아티스트)</span><span class="en">Mon 21 December 2026, 17:00<br>Performance by Bae Yunjae, interactive sound artist</span></dd></div>
+        <div><dt><span class="ko">전시</span><span class="en">Exhibition</span></dt><dd><span class="ko">2026.12.22 (화) – 12.23 (수) 10:00 – 18:00 · 무료 관람</span><span class="en">Tue 22 – Wed 23 December 2026, 10:00 – 18:00 · free admission</span></dd></div>
+        <div><dt><span class="ko">장소</span><span class="en">Venue</span></dt><dd><span class="ko">성균갤러리<br>성균관대학교 인문사회과학캠퍼스 경영관 1층</span><span class="en">Sungkyun Gallery, 1F, Business School<br>Humanities &amp; Social Sciences Campus, Sungkyunkwan University</span></dd></div>
+        <div><dt><span class="ko">주최 · 주관</span><span class="en">Hosted &amp; organised by</span></dt><dd><span class="ko">성균관대학교 · 문화예술미디어융합원 · 트랜스미디어학회</span><span class="en">Sungkyunkwan University · SKKU Convergence Institute for Culture, Arts and Media · Trans Media Institute</span></dd></div>
+        <div><dt><span class="ko">협력</span><span class="en">In cooperation with</span></dt><dd><span class="ko">리브리드</span><span class="en">REBREATHE</span></dd></div>
+        <div><dt><span class="ko">큐레이팅</span><span class="en">Curated by</span></dt><dd><span class="ko">유준오 교수 · 팽지현</span><span class="en">Prof. Junoh Yu · Paeng Jihyun</span></dd></div>
+        <div><dt><span class="ko">규모</span><span class="en">Scale</span></dt><dd><span class="ko">참여 작가 24명 · 선정작 13점</span><span class="en">24 artists · 13 selected works</span></dd></div>
+        <div><dt><span class="ko">시상</span><span class="en">Awards</span></dt><dd><span class="ko">대상 1 · 최우수상 2 · 우수상 2</span><span class="en">1 grand prize · 2 top excellence · 2 excellence</span></dd></div>
+        <div class="wide"><dt><span class="ko">참여 작가</span><span class="en">Artists</span></dt><dd><span class="ko">황민협, 배주영, 오세령, 홍준서, 한민택, 윤서영, 에제키엘, 왕심염, 김동희, 김가영, 김정민, 정희성, 유주영, 배윤재, 이윤지, 서유정, 김윤아, 김시은, 김민주, 조성윤, 유동건, 나시은, 김예준, 변우석</span><span class="en">Hwang Minhyub, Bae Jooyoung, Oh Seryung, Hong Junseo, Han Mintaek, Yoon Seoyoung, Ezekiel, Wang Xinyan, Kim Donghee, Kim Gayoung, Kim Jungmin, Jung Heeseong, Yoo Jooyoung, Bae Yunjae, Lee Yunji, Seo Yujeong, Kim Yuna, Kim Sieun, Kim Minju, Cho Seongyun, Yoo Donggeon, Na Sieun, Kim Yejun, Byun Wooseok</span></dd></div>
+      </dl>
+      <div class="files">
+        <a class="chip web" href="https://archivist.kr/exi?i=1797780347" target="_blank" rel="noopener"><span class="ko">전시 웹페이지 — archivist</span><span class="en">Exhibition page on archivist</span></a>
+        <a class="chip dir" href="https://drive.google.com/drive/folders/1eTAHIqRjv7gig2KpJx8-71uDDe2QDS6g" target="_blank" rel="noopener"><span class="ko">전시 기록 전체 (사진 · 영상)</span><span class="en">All documentation (photos and video)</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h3 class="block"><span class="ko">전시 현장</span><span class="en">At the exhibition</span></h3>
+    <div class="piece-shots">
+      <button class="shot" type="button"><img src="assets/img/cbf-group.jpg" alt="Artists and organisers in front of the exhibition title wall" loading="lazy"></button>
+      <button class="shot" type="button"><img src="assets/img/cbf-entrance.jpg" alt="Festival banner and posters at the gallery entrance" loading="lazy"></button>
+      <button class="shot" type="button"><img src="assets/img/cbf-wall.jpg" alt="Title wall with the exhibition text" loading="lazy"></button>
+      <button class="shot" type="button"><img src="assets/img/cbf-review.jpg" alt="Artists presenting their works on site" loading="lazy"></button>
+      <button class="shot" type="button"><img src="assets/img/cbf-awards.jpg" alt="Award ceremony of the 7th Creative Bridge Festival" loading="lazy"></button>
+    </div>
+  </div>
+
+  <div>
+    <h3 class="block"><span class="ko">선정작 13점</span><span class="en">Thirteen selected works</span></h3>
+    <div class="pieces">
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">절대 멈춰선 안돼</span><span class="en">Never Stop</span></h4><p class="people">황민협 · 배주영 · 오세령 · 홍준서<span class="en"> — Hwang Minhyub, Bae Jooyoung, Oh Seryung, Hong Junseo</span></p></div>
+        <p class="credit"><span class="ko">WORK 01 · KINETIC · 2026 · 성균관대학교 영상학과</span><span class="en">WORK 01 · KINETIC · 2026 · Sungkyunkwan University, Film, Television &amp; Multimedia</span></p>
+        <p class="blurb ko">끊임없이 움직이고 있음을 증명하도록 요구하는 <b>사회의 시선</b>을 다룬다. 전시장에 놓인 여섯 개의 붉은 화살표는 불규칙하게 회전하다가 관객이 걸음을 멈추는 순간 동시에 그 사람을 향한다. 관객이 다시 움직이면 화살표도 각자의 움직임으로 돌아간다. 작품은 멈춘 사람을 지목하는 사회적 시선을 물리적인 움직임과 응시로 구현하며, 일상 속 잠깐의 정지가 왜 불편한 순간이 되는지를 질문한다.</p>
+        <p class="blurb en">The work is about <b>the social gaze</b> that asks us to prove we are always in motion. Six red arrows turn at random until a visitor stops walking, and then all of them point at that person at once. Move again and each arrow drifts back to its own rhythm. By turning the gaze that singles out whoever has stopped into physical movement, the piece asks why a brief pause in daily life should feel so uncomfortable.</p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-01-1.jpg" alt="Never Stop — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-01-2.jpg" alt="Never Stop — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-01-3.jpg" alt="Never Stop — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1jaZZTxqxUi5thJRZaEd1Vx2JCR_iY_Fq" target="_blank" rel="noopener"><span class="ko">현장 영상 클립</span><span class="en">Video clips from the show</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">최선을 다해 내뱉어진 음성도, 점차 흩뿌려져 가며 공기에게 먹혀 버린다는 것</span><span class="en">Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air</span></h4><p class="people">배윤재<span class="en"> — Bae Yunjae</span></p></div>
+        <p class="credit"><span class="ko">WORK 02 · SOUND · 2026</span><span class="en">WORK 02 · SOUND · 2026</span></p>
+        <p class="blurb ko">공간 속에서 발생하는 <b>음성과 신호가 퍼지고 변화하는 과정</b>에 주목한다. 마이크와 다양한 센서를 통해 포착된 공중의 소리는 재조합되어 다채널 사운드 시스템을 통해 공간에 펼쳐진다. 공기 속에서 분산되는 소리는 고정된 형태를 벗어나 끊임없이 변화하는 가변적 상태에 놓인다. 작품은 이러한 과정을 통해 가시화되지 않는 소리의 미세하고 일시적인 상태를 탐구한다. 12월 21일 오프닝에서는 작가의 퍼포먼스가 함께 열렸다.</p>
+        <p class="blurb en">The work attends to <b>how voices and signals spread and change</b> in a room. Sound caught from the air by microphones and various sensors is recombined and played back into the space through a multichannel system. Dispersing in the air, it leaves any fixed form behind and stays in constant change. The piece explores these fine, passing states of sound that are never made visible. The artist also performed at the opening on 21 December.</p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-02-1.jpg" alt="Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-02-2.jpg" alt="Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-02-3.jpg" alt="Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air — exhibition view 3" loading="lazy"></button>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4>⇄</h4><p class="people">김동희<span class="en"> — Kim Donghee</span></p></div>
+        <p class="credit"><span class="ko">WORK 03 · INTERACTIVE · 2026 · 성균관대학교 디자인학과</span><span class="en">WORK 03 · INTERACTIVE · 2026 · Sungkyunkwan University, Design</span></p>
+        <p class="blurb ko"><b>언어적 의미 없이 이루어지는 소통</b>의 가능성을 탐구한다. 특정한 의미를 갖지 않는 아세믹 글쓰기(Asemic Writing)를 바탕으로, 관객은 균사체, 신호등, 소라, 민들레라는 네 비인간 수신자와 메시지를 주고받는다. 한글 메시지는 각 수신자의 고유한 규칙에 따라 새로운 형태의 언어로 변환된다. 작품은 언어적 이해가 반드시 소통의 전제 조건인지 질문하며, 서로 연결되는 행위 자체가 소통의 목적이 될 수 있음을 조명한다.</p>
+        <p class="blurb en">The work explores whether <b>communication can happen without linguistic meaning</b>. Building on asemic writing — writing that carries no specific meaning — visitors exchange messages with four non-human recipients: mycelium, a traffic light, a conch and a dandelion. Each Korean message is converted into a new form of language by that recipient’s own rules. The piece asks whether understanding must come before communication, and suggests that the act of connecting can itself be the purpose.</p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-03-1.jpg" alt="⇄ — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-03-2.jpg" alt="⇄ — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-03-3.jpg" alt="⇄ — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1m8swkuiex5Ke_aD8iIdduX8fa9jVTNoT" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">틱앤트랙 Tick &amp; Track</span><span class="en">Tick &amp; Track</span></h4><p class="people">조성윤 · 유동건<span class="ko"> — 팀 TCK</span><span class="en"> — Cho Seongyun, Yoo Donggeon (team TCK)</span></p></div>
+        <p class="credit"><span class="ko">WORK 04 · INTERACTIVE · 2026 · 청주대학교 디지털미디어디자인학과</span><span class="en">WORK 04 · INTERACTIVE · 2026 · Cheongju University, Digital Media Design</span></p>
+        <p class="blurb ko">지나간 시간이 <b>몸과 감각에 남아 있다</b>는 생각에서 출발한다. 관객의 나이와 현재 심박수를 바탕으로 청소년기 당시의 음악과 오늘의 타로 카드가 선택된다. 음악이 흐르는 동안 타임 파운틴의 물방울은 시간을 거슬러 오르는 듯한 착시를 만들어낸다. 관객은 함께한 사람들과 사진을 찍고 각자의 음악과 카드를 엽서에 담아 간직한다. 작품은 음악과 신체 감각을 매개로 과거의 기억과 현재의 자신을 연결한다.</p>
+        <p class="blurb en">The work starts from the idea that <b>time gone by stays in the body and the senses</b>. A visitor’s age and current heart rate select a song from their teenage years and a tarot card for today. While the music plays, drops in the Time Fountain seem to climb back against time. Visitors take a photograph with the people they came with and keep their song and card on a postcard. Music and bodily sensation connect past memory with the present self.</p>
+        <p class="note-in"><a href="#cju-studio"><span class="ko">← 청주대 「디지털 조형 실습」 기말 작품</span><span class="en">← a final work from Digital Form Studio, Cheongju</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-04-1.jpg" alt="Tick &amp; Track — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-04-2.jpg" alt="Tick &amp; Track — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-04-3.jpg" alt="Tick &amp; Track — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1B_vOIl9kM0I-MZNLoavr-VFfyf2C0bFC" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">Pond; 고해소</span><span class="en">Pond; The Confessional</span></h4><p class="people">배주영 · 황민협<span class="en"> — Bae Jooyoung, Hwang Minhyub</span></p></div>
+        <p class="credit"><span class="ko">WORK 05 · SOUND · 2026 · 성균관대학교 영상학과</span><span class="en">WORK 05 · SOUND · 2026 · Sungkyunkwan University, Film, Television &amp; Multimedia</span></p>
+        <p class="blurb ko">누구에게도 들키고 싶지 않지만, 누군가는 들어주었으면 하는 말이 있다. 그러한 이야기를 자유롭게 털어놓을 수 있는 <b>대나무 숲</b>을 상상하는 데서 출발한다. 관객은 수많은 목소리가 진동하는 공간에서 자신의 속마음을 익명으로 털어놓는다. 녹음된 목소리는 그 누구도 듣지 않고 다른 이들의 목소리와 겹쳐져 식별할 수 없는 상태로 다시 재생된다. 이번 작품은 성균관대학교 수원 캠퍼스에서 전시 중인 〈POND〉와 실시간으로 연결되어, 익명의 목소리를 매개로 서로 다른 시공간과 사람을 잇는다.</p>
+        <p class="blurb en">There are things we want no one to find out, yet wish someone would hear. The work imagines <b>a bamboo grove</b>, the place in the Korean folktale where a secret can be spoken aloud. In a space vibrating with countless voices, visitors confess anonymously. Nobody listens to the recording; it is layered with other people’s voices and played back beyond recognition. This version was linked in real time to <i>POND</i>, on show at the university’s Suwon campus, so that anonymous voices joined people across two places.</p>
+        <p class="note-in"><a href="#nima"><span class="ko">← 「비밀의 못」과 1st N.I.M.A 전시의 「Pond」에서 이어진 작업</span><span class="en">← continues “Pond of Secrets” and the “Pond” shown at 1st N.I.M.A</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-05-1.jpg" alt="Pond; The Confessional — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-05-2.jpg" alt="Pond; The Confessional — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-05-3.jpg" alt="Pond; The Confessional — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1B5VlZXZB8N0RLwwmEqrNGZh9laVvpDVd" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+          <a class="chip dir" href="https://drive.google.com/drive/folders/15ZZvyBC-BQjdIJWiN7uXjrk8utbWGbFI" target="_blank" rel="noopener"><span class="ko">현장 영상 클립</span><span class="en">Video clips from the show</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">나만의 집, 나만의 음악</span><span class="en">Making My Own House And Music</span></h4><p class="people">나시은 · 김예준 · 변우석<span class="en"> — Na Sieun, Kim Yejun, Byun Wooseok</span></p></div>
+        <p class="credit"><span class="ko">WORK 06 · INTERACTIVE · 2026 · 한양대학교 ERICA ICT융합학과</span><span class="en">WORK 06 · INTERACTIVE · 2026 · Hanyang University ERICA, ICT Convergence</span></p>
+        <p class="blurb ko">방 꾸미기라는 친숙한 행동을 <b>작곡 과정</b>으로 변환하는 인터랙티브 전시다. 음악에 대한 전문적인 지식이나 악기 연주 경험이 없어도 심박과 간단한 제스처만으로 음악을 만들 수 있다. 방을 마음에 드는 가구로 채울 수도 있고, 마음에 드는 소리로 채울 수도 있다. 그렇게 채운 방들이 모여 세상에 하나뿐인 자신만의 음악이 완성된다.</p>
+        <p class="blurb en">An interactive exhibition that turns the familiar act of decorating a room into <b>composing</b>. No musical training or instrument is needed: a heartbeat and a few simple gestures are enough. A room can be filled with furniture you like or with sounds you like, and the rooms together add up to a piece of music that belongs to you alone.</p>
+        <p class="note-in"><a href="#hyu-im"><span class="ko">← 한양대 ERICA 「인터랙티브 멀티미디어」 기말 작품</span><span class="en">← a final work from Interactive Multimedia, Hanyang ERICA</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-06-1.jpg" alt="Making My Own House And Music — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-06-2.jpg" alt="Making My Own House And Music — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-06-3.jpg" alt="Making My Own House And Music — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1DuG9V-o_wCFi7-r9fa0397LWAGtqLccp" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">인간 인증</span><span class="en">HUMAN VERIFICATION</span></h4><p class="people">홍준서 · 정희성 · 유주영<span class="ko"> — 팀 튜링룸</span><span class="en"> — Hong Junseo, Jung Heeseong, Yoo Jooyoung (team Turing Room)</span></p></div>
+        <p class="credit"><span class="ko">WORK 07 · PERFORMANCE · 2026 · 성균관대학교 영상학과</span><span class="en">WORK 07 · PERFORMANCE · 2026 · Sungkyunkwan University, Film, Television &amp; Multimedia</span></p>
+        <p class="blurb ko"><b>AI와 인간의 구분이 어려워진 근미래</b>를 배경으로 하는 1인 참여형 전시다. 관객은 인간 인증기관의 피검사자가 되어 행동 검사를 받고, 실제 인간의 영상과 AI로 변환된 영상 사이에서 인간을 판별한다. 이후 면접을 통해 관객 자신도 인간 여부를 판정받는다. 관찰당하고, 타인을 판별하고, 다시 판정받는 일련의 과정은 우리가 인간을 판단하는 기준이 무엇이며, 그 기준이 얼마나 불안정한지를 질문한다.</p>
+        <p class="blurb en">A one-person-at-a-time participatory piece set in <b>a near future where AI and humans are hard to tell apart</b>. The visitor becomes an examinee at a human certification agency, takes behaviour tests, and picks out the human between real footage and footage altered by AI. An interview then decides whether the visitor is human too. Being observed, judging others and being judged in turn, the sequence asks what we use to recognise a human being and how unstable that measure is.</p>
+        <p class="note-in"><a href="#aivideo"><span class="ko">← 성균관대 「AI 기반 영상 제작 워크숍」 기말 「인간인증시스템」에서 발전</span><span class="en">← developed from “Human Verification System”, a final work in the AI Video Production Workshop</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-07-1.jpg" alt="HUMAN VERIFICATION — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-07-2.jpg" alt="HUMAN VERIFICATION — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-07-3.jpg" alt="HUMAN VERIFICATION — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/17I6GlCTY2hJD3KENbhpVBVamML2wymA7" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1nM1gwsCp2oZeCQvL6pr8FUc0SzrGF8HB" target="_blank" rel="noopener"><span class="ko">현장 영상 클립</span><span class="en">Video clips from the show</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">튜닝 Tuning</span><span class="en">Tuning</span></h4><p class="people">김가영 · 김정민 · 에제키엘<span class="ko"> — 팀 일박이김</span><span class="en"> — Kim Gayoung, Kim Jungmin, Ezekiel (team Ilbak-i-Kim)</span></p></div>
+        <p class="credit"><span class="ko">WORK 08 · INTERACTIVE · 2026 · 성균관대학교 영상학과 · 디자인학과</span><span class="en">WORK 08 · INTERACTIVE · 2026 · Sungkyunkwan University, Film, Television &amp; Multimedia · Design</span></p>
+        <p class="blurb ko">끊임없이 속도와 성과를 요구하는 현대사회에서 <b>자신만의 삶의 속도</b>를 발견하는 인터랙티브 게임이다. 관객은 라디오의 안내를 따라 낯선 세계를 탐험하며, 쿠션형 인터랙션 패널을 통해 시간의 흐름을 조절한다. 속도에 따라 변화하는 풍경과 소리, 인물들과의 상호작용은 무심코 지나쳤던 일상의 가치를 발견하게 한다. 작품은 외부의 기준에서 벗어나 스스로 삶의 속도를 조율하는 경험을 제안한다.</p>
+        <p class="blurb en">An interactive game about finding <b>your own pace of life</b> in a society that keeps demanding speed and results. Guided by a radio, the player explores an unfamiliar world and controls the flow of time through a cushion-shaped panel. Landscapes, sounds and encounters that change with speed bring back the value of everyday things passed over without a thought. The work proposes setting the tempo yourself rather than by someone else’s standard.</p>
+        <p class="note-in"><a href="#capstone"><span class="ko">← 성균관대 「캡스톤 디자인」 기말 작품</span><span class="en">← a final work from Capstone Design</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-08-1.jpg" style="object-position:50% 18%" alt="Tuning — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-08-2.jpg" alt="Tuning — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-08-3.jpg" alt="Tuning — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1iqJ9C9AZ8GWQTaFqs2Ur-6o06PfiZbeJ" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">우리가 붙드는 시간</span><span class="en">The Time We Hold</span></h4><p class="people">윤서영 · 에제키엘 · 왕심염<span class="ko"> — 팀 TimeMachine</span><span class="en"> — Yoon Seoyoung, Ezekiel, Wang Xinyan (team TimeMachine)</span></p></div>
+        <p class="credit"><span class="ko">WORK 09 · INTERACTIVE · 2026 · 성균관대학교 영상학과</span><span class="en">WORK 09 · INTERACTIVE · 2026 · Sungkyunkwan University, Film, Television &amp; Multimedia</span></p>
+        <p class="blurb ko"><b>지키고 싶은 것이 두 손보다 많을 때</b> 무엇을 붙들고 무엇을 놓아야 하는지 묻는다. 화면 속 세 촛불은 세 제작자가 각자 지키고 싶었던 기억을 상징한다. 관객이 손잡이를 쥐면 촛불의 소모가 멈추지만, 두 손으로 세 촛불을 모두 지킬 수는 없다. 작품은 선택과 상실의 경험을 통해 무언가를 지킨다는 것이 시간을 멈추는 일이 아니라, 흐르는 시간 속에서 그 곁에 머무는 일임을 이야기한다.</p>
+        <p class="blurb en">The work asks what to hold and what to let go <b>when there is more to protect than two hands can manage</b>. Three candles on screen stand for a memory each of the three makers wanted to keep. Grip a handle and its candle stops burning down, but two hands cannot save all three. Through choice and loss, the piece suggests that keeping something is not stopping time but staying beside it as time passes.</p>
+        <p class="note-in"><a href="#workshop"><span class="ko">← 성균관대 「언리얼 기반 실감 콘텐츠 제작 워크숍」 기말 작품</span><span class="en">← a final work from the Unreal Immersive Content Workshop</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-09-1.jpg" alt="The Time We Hold — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-09-2.jpg" alt="The Time We Hold — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-09-3.jpg" alt="The Time We Hold — exhibition view 3" loading="lazy"></button>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">7제곱미터 미만</span><span class="en">Less than 7m²</span></h4><p class="people">김시은 · 김민주<span class="en"> — Kim Sieun, Kim Minju</span></p></div>
+        <p class="credit"><span class="ko">WORK 10 · MAPPING · 2026 · 청주대학교 디지털미디어디자인학과</span><span class="en">WORK 10 · MAPPING · 2026 · Cheongju University, Digital Media Design</span></p>
+        <p class="blurb ko">대표적인 협소 주거 공간인 고시원을 통해 <b>집의 의미</b>를 다시 묻는다. 관객은 자신의 신체 비율을 바탕으로 생성된 작은 방에서 손잡이를 돌리며 잠을 자고, 공부하고, 식사하는 하루를 경험한다. 일상이 쌓일수록 살림은 늘어나고 자신이 머물 공간은 점차 줄어든다. 작품은 머물 곳이 있다는 것과 일상을 꾸릴 충분한 공간이 있다는 것의 차이를 신체적으로 경험하게 하며, 주거의 본질적인 의미를 질문한다.</p>
+        <p class="blurb en">Through the goshiwon, Korea’s best-known form of tiny single-room housing, the work asks again <b>what a home is</b>. In a small room generated from their own body proportions, visitors turn a knob to sleep, study and eat through a day. As daily life accumulates, belongings grow and the space left for the person shrinks. The body feels the difference between having somewhere to stay and having enough room to live.</p>
+        <p class="note-in"><a href="#cju-studio"><span class="ko">← 청주대 「디지털 조형 실습」 기말 작품</span><span class="en">← a final work from Digital Form Studio, Cheongju</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-10-1.jpg" alt="Less than 7m² — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-10-2.jpg" alt="Less than 7m² — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-10-3.jpg" alt="Less than 7m² — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1zccM5rKJg22gWcmHJSANEQRppd_IRTpG" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+          <a class="chip clip" href="https://drive.google.com/file/d/1U_3uK2hfJQVoxUTgqh_igdidtEm9oSJU/view" target="_blank" rel="noopener"><span class="ko">전시 기록 영상</span><span class="en">Documentation film</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">찰나의 울림</span><span class="en">Echo of a Moment</span></h4><p class="people">이윤지 · 서유정 · 김윤아<span class="ko"> — 팀 ECHO:US</span><span class="en"> — Lee Yunji, Seo Yujeong, Kim Yuna (team ECHO:US)</span></p></div>
+        <p class="credit"><span class="ko">WORK 11 · SOUND · 2026 · 청주대학교 디지털미디어디자인학과</span><span class="en">WORK 11 · SOUND · 2026 · Cheongju University, Digital Media Design</span></p>
+        <p class="blurb ko">짧은 순간의 <b>목소리를 빛깔과 음율로</b> 옮긴다. 관객이 10초 동안 말하면 목소리의 높낮이 · 빠르기 · 밝기가 바다유리 구슬의 색과 6~9초의 음율이 된다. 실제 구슬을 모래판 위에 놓으면 뒷벽에서 자신의 음율이 먼저 다녀간 사람들의 음율과 함께 울린다.</p>
+        <p class="blurb en">The work turns <b>a moment of voice into colour and melody</b>. Speak for ten seconds, and the pitch, pace and brightness of your voice become the colour of a sea-glass marble and a melody six to nine seconds long. Set the real marble on the sand tray, and your tune sounds from the back wall together with those left by earlier visitors.</p>
+        <p class="note-in"><a href="#cju-studio"><span class="ko">← 청주대 「디지털 조형 실습」 기말 작품</span><span class="en">← a final work from Digital Form Studio, Cheongju</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-11-1.jpg" alt="Echo of a Moment — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-11-2.jpg" alt="Echo of a Moment — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-11-3.jpg" alt="Echo of a Moment — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1UDqXIYStQ9nZVNhSWXkAN3RahP9u5jsO" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1rCesYZBmKD-6moQvwtquZkryBcpRAG_B" target="_blank" rel="noopener"><span class="ko">현장 영상 클립</span><span class="en">Video clips from the show</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4>type: rain_forest</h4><p class="people">한민택<span class="en"> — Han Mintaek</span></p></div>
+        <p class="credit"><span class="ko">WORK 12 · INTERACTIVE · 2026 · 성균관대학교 인공지능융합전공 · 영상학과(복수전공)</span><span class="en">WORK 12 · INTERACTIVE · 2026 · Sungkyunkwan University, AI Convergence · Film, Television &amp; Multimedia (double major)</span></p>
+        <p class="blurb ko">타이핑 과정에서 발생하는 <b>신체의 리듬을 소리와 영상으로</b> 전환한다. 관객이 자신의 고민과 기억을 자유롭게 입력하면 글의 내용은 사라지고, 자판을 누른 시간 간격만이 빗방울의 리듬으로 남는다. 익명의 타이핑 흔적들은 대나무 숲에 내리는 비가 되어 서로 어우러진다. 작품은 언어적 의미 너머에 존재하는 개인의 감각과 감정의 흔적에 주목하며, 타인의 리듬을 통해 새로운 소통과 공존의 가능성을 탐색한다.</p>
+        <p class="blurb en">The work turns <b>the bodily rhythm of typing into sound and image</b>. Visitors type out worries and memories freely; the words disappear and only the intervals between keystrokes remain, as the rhythm of raindrops. These anonymous traces mingle as rain over a bamboo forest. Looking past linguistic meaning to traces of sensation and feeling, the piece explores communication and coexistence through other people’s rhythms.</p>
+        <p class="note-in"><a href="#workshop"><span class="ko">← 성균관대 「언리얼 기반 실감 콘텐츠 제작 워크숍」 기말 작품</span><span class="en">← a final work from the Unreal Immersive Content Workshop</span></a></p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-12-1.jpg" alt="type: rain_forest — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-12-2.jpg" alt="type: rain_forest — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-12-3.jpg" alt="type: rain_forest — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/12prY2S-v0Vn2JiCQtV1u4JrTxT-hBAUo" target="_blank" rel="noopener"><span class="ko">현장 영상 클립</span><span class="en">Video clips from the show</span></a>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece-head"><h4><span class="ko">파도가 지나간 자리</span><span class="en">Parallax</span></h4><p class="people">오세령 · 홍준서<span class="en"> — Oh Seryung, Hong Junseo</span></p></div>
+        <p class="credit"><span class="ko">WORK 13 · MAPPING · 2026 · 성균관대학교 영상학과</span><span class="en">WORK 13 · MAPPING · 2026 · Sungkyunkwan University, Film, Television &amp; Multimedia</span></p>
+        <p class="blurb ko"><b>관객의 위치와 움직임</b>에 따라 반투명 천의 형태와 그 위에 투사된 파도가 변화하는 인터랙티브 미디어 설치 작품이다. 관객은 천의 굴곡과 바라보는 위치에 따라 서로 다른 풍경을 마주하며, 타인의 움직임은 자신이 바라보던 풍경에도 영향을 미친다. 작품은 같은 공간과 시간을 공유하더라도 각자의 관점과 경험에 따라 서로 다른 세계를 마주한다는 점에 주목한다. 빛과 소리, 천의 유기적인 움직임을 통해 서로의 존재를 감각하고, 일상의 속도에서 벗어나 잠시 머무르는 명상적 경험을 제안한다.</p>
+        <p class="blurb en">An interactive media installation in which translucent fabric, and the waves projected on it, change with <b>where visitors stand and how they move</b>. The folds and the viewing position give each person a different landscape, and someone else’s movement alters the one you were looking at. The work dwells on how people sharing a place and time still meet different worlds. Light, sound and the organic motion of the cloth make others’ presence felt and offer a meditative pause from the pace of the day.</p>
+        <div class="piece-shots">
+          <button class="shot" type="button"><img src="assets/img/cbf-13-1.jpg" alt="Parallax — exhibition view 1" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-13-2.jpg" alt="Parallax — exhibition view 2" loading="lazy"></button>
+          <button class="shot" type="button"><img src="assets/img/cbf-13-3.jpg" alt="Parallax — exhibition view 3" loading="lazy"></button>
+        </div>
+        <div class="files">
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1pJaoOaGG1SXHjdknkDJLbvMC1uuyFPmd" target="_blank" rel="noopener"><span class="ko">기록 사진</span><span class="en">Documentation photos</span></a>
+          <a class="chip dir" href="https://drive.google.com/drive/folders/1at4fzbFOc8KMqaWntrC78Mz4sPqPkdoF" target="_blank" rel="noopener"><span class="ko">현장 영상 클립</span><span class="en">Video clips from the show</span></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <div>
+    <h3 class="block"><span class="ko">전시 도록</span><span class="en">Exhibition booklet</span></h3>
+    <div class="booklet">
+      <button class="shot" type="button"><img src="assets/img/cbf-booklet-1.jpg" alt="Booklet spread 1" loading="lazy"></button>
+      <button class="shot" type="button"><img src="assets/img/cbf-booklet-2.jpg" alt="Booklet spread 2" loading="lazy"></button>
+      <button class="shot" type="button"><img src="assets/img/cbf-booklet-3.jpg" alt="Booklet spread 3" loading="lazy"></button>
+    </div>
+  </div>
 </section>
 
 <section class="uni-foot">
@@ -4343,8 +4647,8 @@
     <p class="en">The midterm, <b>Time Machine</b>, is a working device built around one of four design variables — speed, repetition, delay, interruption. The final, <b>Time or HOME</b>, is an installation where the audience's own input drives at least two kinds of change in the space, presented to outside critics as something that could actually be exhibited.</p>
     <p class="ko"><b>2026년 12월 9일과 16일, 외부 평가 위원을 초청한 기말발표(Time or HOME)로 마친 수업입니다.</b> 오전 · 오후 두 반 14개 팀 34명이 모두 기말 작품을 발표했습니다. 9팀은 중간 작업을 이어 키웠고, 5팀은 11월 18일 기말 사전 발표를 거치며 매듭의 힘으로 엮는 노리개, 몸에 맞춰 짓는 7㎡ 고시원 방, VR로 다시 들어가는 기억 속 방 같은 새 작업으로 옮겨 갔습니다. 중간발표 카드에는 미니 프로젝트 자료를, 기말 카드에는 시연 · 발표 영상과 기말 사전 발표 자료를 함께 연결했습니다.</p>
     <p class="en"><b>The course closed with the final reviews for Time or HOME on 9 and 16 December 2026, in front of invited outside critics.</b> All fourteen teams — thirty-four students across the morning and afternoon sections — presented a final work. Nine carried their midterm piece forward; five moved to something new after the pre-final review on 18 November, among them a norigae woven from the force of your knots, a 7 m² goshiwon room built to fit your body, and a remembered room you walk back into in VR. Midterm cards link the mini-project files; final cards link the demo and presentation videos and the pre-final decks.</p>
-    <p class="ko">오전반 8팀 모두와 오후반 3팀(빛의 만화경 · 7제곱미터 미만 · me;mo-re 팀)은 선정작에 3 × 3 m 전시 공간과 전시지원금을 주는 <b>Creative Bridge Festival</b>(크리에이티브 브릿지 페스티벌) 공모에도 지원서를 썼습니다. 일부는 사전 발표 때의 제목(시간의 나이테 · 꽃길 탐험 · 오늘을 엮는 실 · Bottle of Voices · 마음의 유영)으로 냈고, 해당 기말 카드에 지원서를 함께 연결했습니다.</p>
-    <p class="en">All eight morning teams and three afternoon teams (those behind Kaleidoscope of Light, Under Seven Square Metres and me;mo-re) also wrote applications for the open call of the <b>Creative Bridge Festival</b>, which gives selected works a 3 × 3 m exhibition space and exhibition funding. Some applied under their pre-final titles (Rings of Time, Flower Path, Weaving Today, Bottle of Voices, Drifting Heart); each application is linked on the team’s final card.</p>
+    <p class="ko">오전반 8팀 모두와 오후반 3팀(빛의 만화경 · 7제곱미터 미만 · me;mo-re 팀)은 선정작에 3 × 3 m 전시 공간과 전시지원금을 주는 <b>Creative Bridge Festival</b>(크리에이티브 브릿지 페스티벌) 공모에도 지원서를 썼습니다. 일부는 사전 발표 때의 제목(시간의 나이테 · 꽃길 탐험 · 오늘을 엮는 실 · Bottle of Voices · 마음의 유영)으로 냈고, 해당 기말 카드에 지원서를 함께 연결했습니다. <b>7제곱미터 미만</b> · <b>찰나의 울림</b> · <b>Tick &amp; Track</b> 세 작품이 선정되어 <a href="#cbf">12월 전시</a>에 출품되었습니다.</p>
+    <p class="en">All eight morning teams and three afternoon teams (those behind Kaleidoscope of Light, Under Seven Square Metres and me;mo-re) also wrote applications for the open call of the <b>Creative Bridge Festival</b>, which gives selected works a 3 × 3 m exhibition space and exhibition funding. Some applied under their pre-final titles (Rings of Time, Flower Path, Weaving Today, Bottle of Voices, Drifting Heart); each application is linked on the team’s final card. Three works — <b>Under Seven Square Metres</b>, <b>Echo of a Moment</b> and <b>Tick &amp; Track</b> — were selected and <a href="#cbf">shown in December</a>.</p>
     <dl class="facts">
       <div><dt><span class="ko">일정</span><span class="en">Schedule</span></dt><dd><span class="ko">16주 · 3개 Act 구성</span><span class="en">16 weeks in three acts</span></dd></div>
       <div><dt><span class="ko">핵심 툴</span><span class="en">Core tools</span></dt><dd>Arduino · Shapr3D · Fusion 360 · TouchDesigner · MadMapper</dd></div>
@@ -4475,24 +4779,31 @@
           <span class="tag">Final · AM 05</span>
           <h4><span class="ko">바람에 맡긴 시간</span><span class="en">Time, Left to the Wind</span></h4>
           <p class="people">정예음 · 오예나<span class="en"> — Jung Yeeum, Oh Yena</span></p>
-          <p class="ko sub">QR로 연 휴대폰에 후회를 적고 거리 센서에 손을 대면 큰 화면의 민들레 홀씨가 날아가고, 남의 후회에 쓴 위로는 편지가 되어 봉투째 날아간다</p>
-          <p class="en sub">Write a regret in the phone app opened by QR and hold a hand to the distance sensor: the dandelion seeds on the big screen blow away, and the comfort you write for a stranger’s regret is sealed in an envelope and carried off</p>
+          <p class="ko sub">QR로 연 휴대폰에 후회를 적고 손수 만든 민들레 오브제를 세게 불면 큰 화면의 홀씨가 날아간다. 모르는 사람의 홀씨를 골라 위로를 쓰고 카드로 꾸며 보내면, 모두의 후회와 위로가 위로의 벽에 모인다 — 소리 센서 · 아두이노 · TouchDesigner · 웹앱</p>
+          <p class="en sub">Write a regret in the phone app opened by QR, then blow hard on a handmade dandelion object and the seeds fly off the big screen. Pick a stranger’s seed, write them a word of comfort, decorate it as a card and send it, and it joins everyone’s regrets and replies on a wall of comfort — sound sensor, Arduino, TouchDesigner and a web app</p>
         </div>
         <div class="media">
-          <a class="mcard" href="https://drive.google.com/file/d/1pflNv3Ho01nQalXdQhefUEhvwsOJS4GR/view" target="_blank" rel="noopener">
-            <span class="mthumb"><img src="assets/img/cju-fs-fin-am-05-1.jpg" alt="Demo video — the phone app in hand" loading="lazy"><span class="play"><span></span></span></span>
-            <span class="mmeta"><b><span class="ko">시연 영상</span><span class="en">Demo video</span></b><em>Video</em></span>
+          <a class="mcard" href="https://youtu.be/dmUcheu4lqA" target="_blank" rel="noopener">
+            <span class="mthumb"><img src="assets/img/cju-fs-fin-am-05-1.jpg" alt="Demo video — the phone app beside the dandelion screen" loading="lazy"><span class="play"><span></span></span></span>
+            <span class="mmeta"><b><span class="ko">시연 영상</span><span class="en">Demo video</span></b><em>YouTube</em></span>
+          </a>
+          <a class="mcard" href="assets/hires/cju-wind.jpg" target="_blank" rel="noopener">
+            <span class="mthumb"><img src="assets/img/cju-fs-fin-am-05-3.jpg" alt="The installation: the big screen with its printed QR, the glowing dandelion object and the information board" loading="lazy"></span>
+            <span class="mmeta"><b><span class="ko">전시 현장</span><span class="en">Installation view</span></b><em>Image</em></span>
           </a>
           <a class="mcard" href="https://drive.google.com/file/d/1V0J9SG8RjugJi7R4BUocN0LiR27hgMTc/view" target="_blank" rel="noopener">
             <span class="mthumb pdf"><img src="assets/img/cju-fs-fin-am-05-2.jpg" alt="Final deck cover — dandelion seed heads" loading="lazy"></span>
-            <span class="mmeta"><b><span class="ko">기말발표 자료</span><span class="en">Final deck</span></b><em>PPTX</em></span>
+            <span class="mmeta"><b><span class="ko">기말발표 자료 (12.08 첫 제출본)</span><span class="en">Final deck (first submission, 8 Dec)</span></b><em>PPTX</em></span>
           </a>
         </div>
         <div class="files">
+          <a class="chip yt" href="https://youtu.be/JaunXvAG2PY" target="_blank" rel="noopener"><span class="ko">발표 영상</span><span class="en">Presentation video</span></a>
+          <a class="chip file" href="https://drive.google.com/file/d/1xbt78986IDopEhSFmhcY7HDxyvA0dihX/view" target="_blank" rel="noopener"><span class="ko">최종 제출본 (ZIP · 3.4 GB) — 재제출 발표 자료 · 맥/윈도우 실행 파일 · 아두이노</span><span class="en">Final submission (ZIP, 3.4 GB) — revised deck, Mac and Windows run kits, Arduino sketches</span></a>
+          <a class="chip clip" href="https://drive.google.com/file/d/1pflNv3Ho01nQalXdQhefUEhvwsOJS4GR/view" target="_blank" rel="noopener"><span class="ko">12.08 시연 영상</span><span class="en">Demo video, 8 Dec</span></a>
           <a class="chip pdf" href="https://drive.google.com/file/d/1OTHEspv6fqqhuCR_tn_Twod6K0OY1Q_N/view" target="_blank" rel="noopener"><span class="ko">기말 사전 발표</span><span class="en">Pre-final deck</span></a>
           <a class="chip pdf" href="https://drive.google.com/file/d/1wfnXMl0no3SIv0Bv0KTIQFgkwRRAaf0j/view" target="_blank" rel="noopener"><span class="ko">크리에이티브 브릿지 페스티벌 지원서</span><span class="en">Creative Bridge Festival application</span></a>
         </div>
-        <p class="note-in"><span class="ko">← 중간발표 「바람에 맡긴 시간」에서 발전</span><span class="en">← developed from the midterm “Time, Left to the Wind”</span></p>
+        <p class="note-in"><span class="ko">← 중간발표 「바람에 맡긴 시간」에서 발전 · 12.21 재제출본에서 거리 센서를 숨으로 부는 민들레 오브제로 바꾸고 위로의 벽 · 나의 보관함을 더함</span><span class="en">← developed from the midterm “Time, Left to the Wind” · the 21 Dec resubmission swapped the distance sensor for a dandelion object you blow on, and added the wall of comfort and a personal archive</span></p>
       </article>
 
       <article class="work">
@@ -4636,6 +4947,7 @@
           <a class="chip ppt" href="https://drive.google.com/file/d/1UM3rJppgpt3EvloZliptFS_mfc5sIiz_/view" target="_blank" rel="noopener"><span class="ko">기말 사전 발표 — 기억의 악보</span><span class="en">Pre-final deck — Score of Memory</span></a>
         </div>
         <p class="note-in"><span class="ko">← 중간발표 「기억의 악보」에서 발전</span><span class="en">← developed from the midterm “Score of Memory”</span></p>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a></span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a></span></p>
       </article>
 
       <article class="work">
@@ -4689,6 +5001,7 @@
           <a class="chip pdf" href="https://drive.google.com/file/d/1rd2U-9S_CFidHE8_A17VTQ7csu1poCN3/view" target="_blank" rel="noopener"><span class="ko">크리에이티브 브릿지 페스티벌 지원서</span><span class="en">Creative Bridge Festival application</span></a>
         </div>
         <p class="note-in"><span class="ko">← 중간발표 「JAR OF TODAY — 오늘의 병」과 같은 팀 · 새 작업</span><span class="en">← the same team as the midterm “Jar of Today”, on a new piece</span></p>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a> (전시 참여: 김시은 · 김민주)</span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a> (exhibited by Kim Sieun and Kim Minju)</span></p>
       </article>
 
       <article class="work">
@@ -4735,6 +5048,7 @@
           <a class="chip pdf" href="https://drive.google.com/file/d/1tFGNO2udQL_ChVCvjwKaKtxDpaqjp2f_/view" target="_blank" rel="noopener"><span class="ko">기말 사전 발표</span><span class="en">Pre-final deck</span></a>
         </div>
         <p class="note-in"><span class="ko">← 중간발표 「Tick &amp; Track」에서 발전</span><span class="en">← developed from the midterm “Tick &amp; Track”</span></p>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a></span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a></span></p>
       </article>
 
 
@@ -6617,8 +6931,8 @@
     <p class="en">The first half runs on <b>healing and nature</b>. After two online weeks in which students used Claude to build a website or app explaining ‘time’ and then ‘healing’, they set the tone of a scene in Twinmotion through light, weather, material and vegetation, cut it on a timeline with Unreal Engine’s Sequencer, and presented on 23 October. The syllabus assumed teams of three, but in the recorded material seven students each presented a space of their own — a quiet walk, a forest that breathes with you, a greenhouse crossed barefoot, an island of objects, a palace room open to an artisan’s sounds, a Finnish sauna and a jazz club.</p>
     <p class="ko">후반부는 3D 스캐닝, Arduino 센서 → TouchDesigner → Unreal(OSC · Spout) 연동, MadMapper 프로젝션 매핑을 거쳐 11월 20일 기말 사전 발표에서 방향을 점검하고, 12월 11일 외부 심사위원이 참여하는 시연 중심의 기말 발표로 마무리하도록 설계했습니다. 기말은 개인 자유주제로 계획했으나, 실제로는 중간발표의 여섯 명이 <b>3인 2팀</b>으로 모였습니다. 「Making My Own House And Music」은 가구를 고르는 일을 작곡으로 바꿔 갤럭시 워치의 심박과 웹캠 손짓에 반응하고, 「A Campealing Project」는 손 추적 · 기울기 센서 · 웹 앱으로 모닥불 · 호수 · 밤하늘의 캠프장을 움직입니다.</p>
     <p class="en">The second half moves through 3D scanning, an Arduino sensor → TouchDesigner → Unreal pipeline over OSC and Spout, and MadMapper projection mapping, checks direction at the pre-final review on 20 November, and was planned to close on 11 December with a demo-led final in front of external critics. The final was set as an individual free topic; in practice six of the midterm students regrouped into <b>two teams of three</b>. <i>Making My Own House And Music</i> turns furnishing a house into composing and answers a Galaxy Watch heartbeat and webcam hand gestures; <i>A Campealing Project</i> runs a night-time campsite — campfire, lake and sky — on hand tracking, a tilt sensor and a web app.</p>
-    <p class="ko">두 팀 모두 <b>크리에이티브 브릿지 페스티벌(Creative Bridge Festival)</b> 지원서를 작성했고, 기말 발표 자료에 따르면 「Making My Own House And Music」이 선정되어 12월 전시를 앞두고 있었습니다.</p>
-    <p class="en">Both teams wrote applications for the <b>Creative Bridge Festival</b>; according to their final deck, <i>Making My Own House And Music</i> was selected, with an exhibition scheduled for December.</p>
+    <p class="ko">두 팀 모두 <b>크리에이티브 브릿지 페스티벌(Creative Bridge Festival)</b> 지원서를 작성했고, 「Making My Own House And Music」이 선정되어 12월 21–23일 성균갤러리 <a href="#cbf">전시</a>에 출품되었습니다.</p>
+    <p class="en">Both teams wrote applications for the <b>Creative Bridge Festival</b>; <i>Making My Own House And Music</i> was selected and <a href="#cbf">shown at Sungkyun Gallery</a> on 21–23 December.</p>
     <dl class="facts">
       <div><dt><span class="ko">학기</span><span class="en">Term</span></dt><dd><span class="ko">2026학년도 2학기 · 15주 (9.4 – 12.11)</span><span class="en">Fall 2026 · 15 weeks (4 Sep – 11 Dec)</span></dd></div>
       <div><dt><span class="ko">핵심 툴</span><span class="en">Core tools</span></dt><dd>Claude · Twinmotion · Unreal Engine · Arduino · TouchDesigner · MadMapper</dd></div>
@@ -6656,7 +6970,7 @@
           <a class="chip file" href="https://drive.google.com/file/d/16P8MOU2s_1wGJ4UQ7__KsoEAFY_nWInO/view" target="_blank" rel="noopener"><span class="ko">크리에이티브 브릿지 페스티벌 지원서 (HWP)</span><span class="en">Creative Bridge Festival application (HWP)</span></a>
         </div>
         <p class="note-in"><span class="ko">← 중간 개인 작업 「걷기 시뮬레이터」 · 「Breathing Forest」 · 「World in Motion」의 세 사람이 팀을 이룸</span><span class="en">← formed by the students behind the midterm projects Walking Simulator, Breathing Forest and World in Motion</span></p>
-        <p class="note-in"><span class="ko">→ <b>크리에이티브 브릿지 페스티벌</b> 선정 · 12월 전시 예정 (기말 발표 자료 기준)</span><span class="en">→ selected for the <b>Creative Bridge Festival</b>, exhibition scheduled for December (per the final deck)</span></p>
+        <p class="note-in"><span class="ko">→ <a href="#cbf"><b>제7회 크리에이티브 브릿지 페스티벌</b> 선정 · 전시</a></span><span class="en">→ selected for and shown at the <a href="#cbf"><b>7th Creative Bridge Festival</b></a></span></p>
       </article>
 
       <article class="work">
